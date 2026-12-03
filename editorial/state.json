@@ -2,7 +2,9 @@
   "pending": {
     "id": "eredita-073",
     "url": "https://ereditaesuccessioni.it/approfondimenti/conguaglio-nella-divisione-importo-tempi-e-garanzie-dell-accordo",
-    "stagedAt": "2026-12-03T08:58:35.767Z"
+    "stagedAt": "2026-12-03T08:58:35.767Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-03T08:58:57.782Z"
   },
   "lastVerified": {
     "id": "eredita-062",
