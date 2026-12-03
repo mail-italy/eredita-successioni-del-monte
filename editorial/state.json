@@ -1,15 +1,9 @@
 {
-  "pending": {
+  "pending": null,
+  "lastVerified": {
     "id": "eredita-073",
     "url": "https://ereditaesuccessioni.it/approfondimenti/conguaglio-nella-divisione-importo-tempi-e-garanzie-dell-accordo",
-    "stagedAt": "2026-12-03T08:58:35.767Z",
-    "deployAttempts": 1,
-    "deployRequestedAt": "2026-12-03T08:58:57.782Z"
-  },
-  "lastVerified": {
-    "id": "eredita-062",
-    "url": "https://ereditaesuccessioni.it/approfondimenti/delega-sul-conto-e-decesso-ricostruire-le-operazioni-successive",
-    "checkedAt": "2026-11-29T16:14:10.381Z",
+    "checkedAt": "2026-12-03T08:59:55.302Z",
     "indexNowStatus": 200,
     "indexingVerified": false
   }
