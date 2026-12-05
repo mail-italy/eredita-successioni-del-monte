@@ -1,15 +1,9 @@
 {
-  "pending": {
+  "pending": null,
+  "lastVerified": {
     "id": "eredita-083",
     "url": "https://ereditaesuccessioni.it/approfondimenti/collezioni-ereditate-catalogo-provenienza-e-stima-specialistica",
-    "stagedAt": "2026-12-05T16:20:00.102Z",
-    "deployAttempts": 1,
-    "deployRequestedAt": "2026-12-05T16:20:23.262Z"
-  },
-  "lastVerified": {
-    "id": "eredita-073",
-    "url": "https://ereditaesuccessioni.it/approfondimenti/conguaglio-nella-divisione-importo-tempi-e-garanzie-dell-accordo",
-    "checkedAt": "2026-12-03T08:59:55.302Z",
+    "checkedAt": "2026-12-05T16:21:20.148Z",
     "indexNowStatus": 200,
     "indexingVerified": false
   }
