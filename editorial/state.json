@@ -2,7 +2,9 @@
   "pending": {
     "id": "eredita-083",
     "url": "https://ereditaesuccessioni.it/approfondimenti/collezioni-ereditate-catalogo-provenienza-e-stima-specialistica",
-    "stagedAt": "2026-12-05T16:20:00.102Z"
+    "stagedAt": "2026-12-05T16:20:00.102Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-05T16:20:23.262Z"
   },
   "lastVerified": {
     "id": "eredita-073",
