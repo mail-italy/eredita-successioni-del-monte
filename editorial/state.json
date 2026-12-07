@@ -2,7 +2,9 @@
   "pending": {
     "id": "eredita-093",
     "url": "https://ereditaesuccessioni.it/approfondimenti/scelta-della-legge-nazionale-nel-testamento-la-professio-iuris",
-    "stagedAt": "2026-12-07T20:43:45.178Z"
+    "stagedAt": "2026-12-07T20:43:45.178Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-07T20:44:06.649Z"
   },
   "lastVerified": {
     "id": "eredita-083",
