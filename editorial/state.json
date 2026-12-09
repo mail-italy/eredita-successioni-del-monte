@@ -2,7 +2,9 @@
   "pending": {
     "id": "eredita-006",
     "url": "https://ereditaesuccessioni.it/approfondimenti/si-trova-soltanto-una-fotocopia-del-testamento-come-conservare-le-prove",
-    "stagedAt": "2026-12-09T22:23:53.780Z"
+    "stagedAt": "2026-12-09T22:23:53.780Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-09T22:24:10.531Z"
   },
   "lastVerified": {
     "id": "eredita-093",
