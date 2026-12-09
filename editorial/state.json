@@ -1,15 +1,9 @@
 {
-  "pending": {
+  "pending": null,
+  "lastVerified": {
     "id": "eredita-006",
     "url": "https://ereditaesuccessioni.it/approfondimenti/si-trova-soltanto-una-fotocopia-del-testamento-come-conservare-le-prove",
-    "stagedAt": "2026-12-09T22:23:53.780Z",
-    "deployAttempts": 1,
-    "deployRequestedAt": "2026-12-09T22:24:10.531Z"
-  },
-  "lastVerified": {
-    "id": "eredita-093",
-    "url": "https://ereditaesuccessioni.it/approfondimenti/scelta-della-legge-nazionale-nel-testamento-la-professio-iuris",
-    "checkedAt": "2026-12-07T20:45:06.896Z",
+    "checkedAt": "2026-12-09T22:25:07.463Z",
     "indexNowStatus": 200,
     "indexingVerified": false
   }
