@@ -1,15 +1,9 @@
 {
-  "pending": {
+  "pending": null,
+  "lastVerified": {
     "id": "eredita-025",
     "url": "https://ereditaesuccessioni.it/approfondimenti/fratelli-unilaterali-e-germani-perche-il-rapporto-di-parentela-conta",
-    "stagedAt": "2026-12-13T22:48:23.765Z",
-    "deployAttempts": 1,
-    "deployRequestedAt": "2026-12-13T22:48:39.644Z"
-  },
-  "lastVerified": {
-    "id": "eredita-006",
-    "url": "https://ereditaesuccessioni.it/approfondimenti/si-trova-soltanto-una-fotocopia-del-testamento-come-conservare-le-prove",
-    "checkedAt": "2026-12-09T22:25:07.463Z",
+    "checkedAt": "2026-12-13T22:49:35.613Z",
     "indexNowStatus": 200,
     "indexingVerified": false
   }
