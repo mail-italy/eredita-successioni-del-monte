@@ -2,7 +2,9 @@
   "pending": {
     "id": "eredita-039",
     "url": "https://ereditaesuccessioni.it/approfondimenti/accettazione-beneficiata-vendere-un-bene-richiede-una-verifica-preventiva",
-    "stagedAt": "2026-12-16T17:55:43.045Z"
+    "stagedAt": "2026-12-16T17:55:43.045Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-16T17:56:00.352Z"
   },
   "lastVerified": {
     "id": "eredita-025",
