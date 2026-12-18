@@ -2,7 +2,9 @@
   "pending": {
     "id": "eredita-007",
     "url": "https://ereditaesuccessioni.it/approfondimenti/testamento-pubblico-e-capacita-del-testatore-perche-conta-il-momento-dell-atto",
-    "stagedAt": "2026-12-18T13:48:10.176Z"
+    "stagedAt": "2026-12-18T13:48:10.176Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-18T13:48:29.117Z"
   },
   "lastVerified": {
     "id": "eredita-039",
