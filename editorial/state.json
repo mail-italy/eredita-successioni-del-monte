@@ -2,7 +2,9 @@
   "pending": {
     "id": "eredita-054",
     "url": "https://ereditaesuccessioni.it/approfondimenti/spese-di-studio-e-mantenimento-quando-non-si-riportano-in-collazione",
-    "stagedAt": "2026-12-20T13:15:32.565Z"
+    "stagedAt": "2026-12-20T13:15:32.565Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-20T13:15:49.243Z"
   },
   "lastVerified": {
     "id": "eredita-007",
