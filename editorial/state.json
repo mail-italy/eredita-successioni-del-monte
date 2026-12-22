@@ -2,7 +2,9 @@
   "pending": {
     "id": "eredita-064",
     "url": "https://ereditaesuccessioni.it/approfondimenti/polizza-vita-e-beneficiario-distinguere-capitale-e-premi-versati",
-    "stagedAt": "2026-12-22T14:57:17.286Z"
+    "stagedAt": "2026-12-22T14:57:17.286Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-22T14:57:36.044Z"
   },
   "lastVerified": {
     "id": "eredita-054",
