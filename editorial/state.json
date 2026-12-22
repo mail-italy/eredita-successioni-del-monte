@@ -1,15 +1,9 @@
 {
-  "pending": {
+  "pending": null,
+  "lastVerified": {
     "id": "eredita-064",
     "url": "https://ereditaesuccessioni.it/approfondimenti/polizza-vita-e-beneficiario-distinguere-capitale-e-premi-versati",
-    "stagedAt": "2026-12-22T14:57:17.286Z",
-    "deployAttempts": 1,
-    "deployRequestedAt": "2026-12-22T14:57:36.044Z"
-  },
-  "lastVerified": {
-    "id": "eredita-054",
-    "url": "https://ereditaesuccessioni.it/approfondimenti/spese-di-studio-e-mantenimento-quando-non-si-riportano-in-collazione",
-    "checkedAt": "2026-12-20T13:16:46.426Z",
+    "checkedAt": "2026-12-22T14:58:36.495Z",
     "indexNowStatus": 200,
     "indexingVerified": false
   }
