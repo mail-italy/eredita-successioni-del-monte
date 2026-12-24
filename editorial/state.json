@@ -1,15 +1,9 @@
 {
-  "pending": {
+  "pending": null,
+  "lastVerified": {
     "id": "eredita-074",
     "url": "https://ereditaesuccessioni.it/approfondimenti/stima-della-casa-ereditata-quali-dati-consegnare-al-tecnico",
-    "stagedAt": "2026-12-24T14:48:30.173Z",
-    "deployAttempts": 1,
-    "deployRequestedAt": "2026-12-24T14:48:52.132Z"
-  },
-  "lastVerified": {
-    "id": "eredita-064",
-    "url": "https://ereditaesuccessioni.it/approfondimenti/polizza-vita-e-beneficiario-distinguere-capitale-e-premi-versati",
-    "checkedAt": "2026-12-22T14:58:36.495Z",
+    "checkedAt": "2026-12-24T14:49:50.935Z",
     "indexNowStatus": 200,
     "indexingVerified": false
   }
