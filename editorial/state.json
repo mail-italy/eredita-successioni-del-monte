@@ -2,7 +2,9 @@
   "pending": {
     "id": "eredita-084",
     "url": "https://ereditaesuccessioni.it/approfondimenti/quadri-ereditati-distinguere-autenticita-proprieta-e-valore",
-    "stagedAt": "2026-12-26T14:07:13.871Z"
+    "stagedAt": "2026-12-26T14:07:13.871Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2026-12-26T14:07:29.358Z"
   },
   "lastVerified": {
     "id": "eredita-074",
