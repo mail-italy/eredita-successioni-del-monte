@@ -1,15 +1,9 @@
 {
-  "pending": {
+  "pending": null,
+  "lastVerified": {
     "id": "eredita-084",
     "url": "https://ereditaesuccessioni.it/approfondimenti/quadri-ereditati-distinguere-autenticita-proprieta-e-valore",
-    "stagedAt": "2026-12-26T14:07:13.871Z",
-    "deployAttempts": 1,
-    "deployRequestedAt": "2026-12-26T14:07:29.358Z"
-  },
-  "lastVerified": {
-    "id": "eredita-074",
-    "url": "https://ereditaesuccessioni.it/approfondimenti/stima-della-casa-ereditata-quali-dati-consegnare-al-tecnico",
-    "checkedAt": "2026-12-24T14:49:50.935Z",
+    "checkedAt": "2026-12-26T14:08:30.263Z",
     "indexNowStatus": 200,
     "indexingVerified": false
   }
