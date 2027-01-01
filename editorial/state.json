@@ -2,7 +2,9 @@
   "pending": {
     "id": "eredita-040",
     "url": "https://ereditaesuccessioni.it/approfondimenti/pagare-i-creditori-dell-eredita-beneficiata-evitare-pagamenti-disordinati",
-    "stagedAt": "2027-01-01T15:46:52.875Z"
+    "stagedAt": "2027-01-01T15:46:52.875Z",
+    "deployAttempts": 1,
+    "deployRequestedAt": "2027-01-01T15:47:11.136Z"
   },
   "lastVerified": {
     "id": "eredita-026",
