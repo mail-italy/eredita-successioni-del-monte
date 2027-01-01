@@ -1,15 +1,9 @@
 {
-  "pending": {
+  "pending": null,
+  "lastVerified": {
     "id": "eredita-040",
     "url": "https://ereditaesuccessioni.it/approfondimenti/pagare-i-creditori-dell-eredita-beneficiata-evitare-pagamenti-disordinati",
-    "stagedAt": "2027-01-01T15:46:52.875Z",
-    "deployAttempts": 1,
-    "deployRequestedAt": "2027-01-01T15:47:11.136Z"
-  },
-  "lastVerified": {
-    "id": "eredita-026",
-    "url": "https://ereditaesuccessioni.it/approfondimenti/genitori-del-defunto-senza-figli-quali-rapporti-familiari-verificare",
-    "checkedAt": "2026-12-30T15:04:29.336Z",
+    "checkedAt": "2027-01-01T15:48:09.391Z",
     "indexNowStatus": 200,
     "indexingVerified": false
   }
